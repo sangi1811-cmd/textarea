@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+    <head><title>book donation form</title></head>
+    <body>
+        <center>
+            <h1>book donation form</h1>
+            <p>fill out the following details for donating books</p>
+        </center>
+        <hr>
+        <form>
+        <fieldset>
+            <legend>personal information</legend>
+            <label>student name</label>
+            <input type="text" placeholder="enter your full name" /><br><br>
+
+            <label>student ID</label>
+            <input type="password" placeholder="password please"/><br><br>
+
+            <label>date of filling the form</label>
+            <input type="date"/><br>
+        
+        </fieldset><br>
+
+        <fieldset>
+            <legend>about the book</legend>
+            <label>type/category of book</label><br>
+            <select id="book">
+                <option value="">select your type of book</option>
+                <option value="fiction">fiction</option>
+                <option value="sci-fi">sci-fi</option>
+                <option value="comics">comics</option>
+                <option value="novels">novels</option>
+                <option value="encyclopedias">encyclopedias</option>
+            </select><br><br>
+
+            <label>condition of the book</label><br>
+            <input type="radio" name="condition" value="used">used<br>
+            <input type="radio" name="condition" value="new">new<br>
+            <input type="radio" name="condition" value="torn pgs">torn pgs<br><br>
+
+            <label>about the book</label><br>
+            <textarea rows="8" cols="20" placeholder="write the name(s) and number of books"></textarea><br><br>
+
+            </fieldset>
+            <fieldset>
+                <legend>submission</legend>
+                <label>day of submission (your choice)</label><br>
+                <input type="checkbox" name="monday,tuesday">monday,tuesday<br>
+                <input type="checkbox" name="wednesday">wednesday<br>
+                <input type="checkbox" name="thursday,friday">thursday,friday<br>
+                <p><b>note:</b>please donate at the b-block library and register your name within the timings 9:00a.m. to 3:00p.m</p>
+                <br>
+                <input type="submit" value="donate my book">
+
+            </fieldset>
+
+
+
+
+
+        
+        </form>
+    </body>
+</html>
